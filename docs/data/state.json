@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11T21:52:16.639Z",
+ "updated": "2026-12-12T07:05:17.565Z",
  "assets": {
   "ftse": {
    "k": "2026-11-30",
@@ -271,7 +271,7 @@
   }
  },
  "queue": [],
- "step": "live",
+ "step": "fr-warn",
  "pendingQueue": 0,
  "goldSnap": {
   "k": "2026-12-07",
