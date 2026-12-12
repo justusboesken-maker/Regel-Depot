@@ -1,16 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-12T07:05:17.565Z",
+ "updated": "2026-12-12T08:57:20.826Z",
  "assets": {
   "ftse": {
-   "k": "2026-11-30",
-   "d": "2026-12-04",
-   "c": 176.73,
-   "m": 176.8579,
-   "dist": -0.000723,
+   "k": "2026-12-07",
+   "d": "2026-12-11",
+   "c": 171.99,
+   "m": 177.0003,
+   "dist": -0.028306,
    "st": 0,
    "up": 0,
-   "dn": 3,
+   "dn": 4,
    "changed": false,
    "lastSwitch": {
     "k": "2026-11-23",
@@ -20,23 +20,23 @@
     "m": 176.5868
    },
    "next": {
-    "above": 177.1025,
-    "bandUp": 182.5273,
-    "bandDown": 171.6843
+    "above": 177.252,
+    "bandUp": 182.6814,
+    "bandDown": 171.8292
    },
    "rule": {
     "type": "confirm",
     "n": 2
    },
-   "weeks": 759,
-   "updated": "2026-12-05T00:13:02.845Z",
+   "weeks": 760,
+   "updated": "2026-12-12T08:57:20.826Z",
    "src": "alphavantage VWRD.LON weekly adjusted",
    "fallback": false,
    "primaryError": null,
    "pending": null,
    "holiday": false,
    "partial": false,
-   "edge": true,
+   "edge": false,
    "preliminary": null,
    "prelimLabel": null,
    "prelim": []
@@ -271,7 +271,7 @@
   }
  },
  "queue": [],
- "step": "fr-warn",
+ "step": "fr-close",
  "pendingQueue": 0,
  "goldSnap": {
   "k": "2026-12-07",
@@ -284,7 +284,7 @@
  "outage": {
   "lbma": {
    "since": "2026-10-02T14:22:34.478Z",
-   "last": "2026-12-11T21:52:16.639Z",
+   "last": "2026-12-12T08:57:20.826Z",
    "err": "LBMA HTTP 403 (3 Versuche)"
   }
  }
