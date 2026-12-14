@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T13:54:13.501Z",
+ "updated": "2026-12-14T17:42:11.104Z",
  "assets": {
   "ftse": {
    "k": "2026-12-07",
@@ -270,9 +270,18 @@
    "src": "coinbase BTC-USD spot"
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "id": "err-lbma-2026-12-14",
+   "title": "Investus: LBMA-Fixing fehlt",
+   "body": "Die LBMA ist seit 02.10., 16:22 Uhr nicht erreichbar (LBMA HTTP 403 (3 Versuche)). Vorläufig mit dem Spotpreis nach dem Fixing gebucht: 02.10. 4.187,70 $, 09.10. 4.187,40 $, 16.10. 4.192,40 $, 23.10. 3.990,90 $, 30.10. 3.884,70 $, 06.11. 4.062,30 $, 13.11. 3.880,27 $, 20.11. 3.527,17 $, 27.11. 3.650,00 $, 04.12. 3.732,81 $, 11.12. 3.731,25 $. Sobald die LBMA wieder antwortet, ersetzt das Fixing diese Schlüsse; ändert sich dadurch die Regel, kommt eine Nachricht.",
+   "tag": "err-gold",
+   "url": "./#status",
+   "ts": "2026-12-14T17:42:11.104Z"
+  }
+ ],
  "step": "mo-close",
- "pendingQueue": 0,
+ "pendingQueue": 1,
  "goldSnap": {
   "k": "2026-12-07",
   "d": "2026-12-11",
@@ -284,7 +293,7 @@
  "outage": {
   "lbma": {
    "since": "2026-10-02T14:22:34.478Z",
-   "last": "2026-12-14T13:54:13.501Z",
+   "last": "2026-12-14T17:42:11.104Z",
    "err": "LBMA HTTP 403 (3 Versuche)"
   }
  }
