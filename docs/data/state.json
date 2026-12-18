@@ -1,45 +1,56 @@
 {
  "version": 1,
- "updated": "2026-12-18T18:56:32.106Z",
+ "updated": "2026-12-18T21:18:46.268Z",
  "assets": {
   "ftse": {
-   "k": "2026-12-07",
-   "d": "2026-12-11",
-   "c": 171.99,
-   "m": 177.0003,
-   "dist": -0.028306,
+   "k": "2026-12-14",
+   "d": "2026-12-18",
+   "c": 174.13,
+   "m": 176.5683,
+   "dist": -0.01381,
    "st": 0,
    "up": 0,
-   "dn": 4,
+   "dn": 5,
    "changed": false,
    "lastSwitch": {
     "k": "2026-11-23",
     "d": "2026-11-27",
     "to": 0,
-    "c": 174.72,
-    "m": 176.5868
+    "c": 174.0952,
+    "m": 175.9553
    },
    "next": {
-    "above": 177.252,
-    "bandUp": 182.6814,
-    "bandDown": 171.8292
+    "above": 176.7701,
+    "bandUp": 182.1848,
+    "bandDown": 171.3621
    },
    "rule": {
     "type": "confirm",
     "n": 2
    },
-   "weeks": 760,
-   "updated": "2026-12-12T08:57:20.826Z",
-   "src": "alphavantage VWRD.LON weekly adjusted",
+   "weeks": 761,
+   "updated": "2026-12-18T21:18:46.268Z",
+   "src": "alphavantage VWRD.LON weekly adjusted + Schlusskurs 2026-12-18 aus dem EODHD-Live-Kurs (vorläufig)",
    "fallback": false,
    "primaryError": null,
    "pending": null,
    "holiday": false,
    "partial": false,
    "edge": false,
-   "preliminary": null,
-   "prelimLabel": null,
-   "prelim": []
+   "preliminary": "2026-12-18",
+   "prelimLabel": "EODHD-Live-Kurs",
+   "prelim": [
+    {
+     "k": "2026-12-14",
+     "d": "2026-12-18",
+     "c": 174.13,
+     "label": "EODHD-Live-Kurs",
+     "why": null,
+     "src": "alphavantage VWRD.LON weekly adjusted + Schlusskurs 2026-12-18 aus dem EODHD-Live-Kurs (vorläufig)",
+     "fallback": false,
+     "primaryError": null
+    }
+   ]
   },
   "btc": {
    "k": "2026-12-07",
@@ -281,7 +292,7 @@
   }
  },
  "queue": [],
- "step": "fr-warn",
+ "step": "fr-close",
  "pendingQueue": 0,
  "goldSnap": {
   "k": "2026-12-14",
@@ -294,7 +305,7 @@
  "outage": {
   "lbma": {
    "since": "2026-10-02T14:22:34.478Z",
-   "last": "2026-12-18T17:38:32.176Z",
+   "last": "2026-12-18T21:18:46.268Z",
    "err": "LBMA HTTP 403 (3 Versuche)"
   }
  }
