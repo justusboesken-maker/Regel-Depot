@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18T22:51:26.597Z",
+ "updated": "2026-12-19T00:38:46.254Z",
  "assets": {
   "ftse": {
    "k": "2026-12-14",
@@ -29,10 +29,10 @@
     "n": 2
    },
    "weeks": 761,
-   "updated": "2026-12-18T22:51:26.597Z",
-   "src": "alphavantage VWRD.LON weekly adjusted + Schlusskurs 2026-12-18 aus dem EODHD-Live-Kurs (vorläufig)",
-   "fallback": false,
-   "primaryError": null,
+   "updated": "2026-12-19T00:38:46.254Z",
+   "src": "eodhd VWRD.LSE bereinigt, angeglichen an die gespeicherte Reihe (Faktor 1.00000, Woche 2026-12-14) + Schlusskurs 2026-12-18 aus dem EODHD-Live-Kurs (vorläufig)",
+   "fallback": true,
+   "primaryError": "Alpha Vantage: Invalid API call. Please retry or visit the documentation (https://www.alphavantage.co/documentation/) for TIME_SERIES_WEEKLY_ADJUSTED.",
    "pending": null,
    "holiday": false,
    "partial": false,
@@ -46,9 +46,9 @@
      "c": 174.13,
      "label": "EODHD-Live-Kurs",
      "why": null,
-     "src": "alphavantage VWRD.LON weekly adjusted + Schlusskurs 2026-12-18 aus dem EODHD-Live-Kurs (vorläufig)",
-     "fallback": false,
-     "primaryError": null
+     "src": "eodhd VWRD.LSE bereinigt, angeglichen an die gespeicherte Reihe (Faktor 1.00000, Woche 2026-12-14) + Schlusskurs 2026-12-18 aus dem EODHD-Live-Kurs (vorläufig)",
+     "fallback": true,
+     "primaryError": "Alpha Vantage: Invalid API call. Please retry or visit the documentation (https://www.alphavantage.co/documentation/) for TIME_SERIES_WEEKLY_ADJUSTED."
     }
    ]
   },
@@ -305,7 +305,7 @@
  "outage": {
   "lbma": {
    "since": "2026-10-02T14:22:34.478Z",
-   "last": "2026-12-18T22:51:26.597Z",
+   "last": "2026-12-19T00:38:46.254Z",
    "err": "LBMA HTTP 403 (3 Versuche)"
   }
  }
