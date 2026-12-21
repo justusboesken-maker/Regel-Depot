@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20T23:32:00.246Z",
+ "updated": "2026-12-21T02:32:21.763Z",
  "assets": {
   "ftse": {
    "k": "2026-12-14",
@@ -42,14 +42,14 @@
    "prelim": []
   },
   "btc": {
-   "k": "2026-12-07",
-   "d": "2026-12-13",
-   "c": 47568.4,
-   "m": 72187.4652,
-   "dist": -0.341043,
+   "k": "2026-12-14",
+   "d": "2026-12-20",
+   "c": 46402.85,
+   "m": 71287.2524,
+   "dist": -0.349072,
    "st": 0,
    "up": 0,
-   "dn": 6,
+   "dn": 7,
    "changed": false,
    "lastSwitch": {
     "k": "2026-11-09",
@@ -59,16 +59,16 @@
     "m": 74987.019
    },
    "next": {
-    "above": 71795.0973,
-    "bandUp": 73994.2529,
-    "bandDown": 69598.633
+    "above": 70888.4727,
+    "bandUp": 73059.8574,
+    "bandDown": 68719.7452
    },
    "rule": {
     "type": "band",
     "p": 0.03
    },
-   "weeks": 639,
-   "updated": "2026-12-14T10:57:40.422Z",
+   "weeks": 640,
+   "updated": "2026-12-21T02:32:21.763Z",
    "src": "coinbase BTC-USD",
    "fallback": false,
    "primaryError": null,
@@ -281,7 +281,7 @@
   }
  },
  "queue": [],
- "step": "so-warn",
+ "step": "btc-close",
  "pendingQueue": 0,
  "goldSnap": {
   "k": "2026-12-14",
