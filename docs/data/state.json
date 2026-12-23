@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T12:08:52.346Z",
+ "updated": "2026-12-23T19:31:22.705Z",
  "assets": {
   "ftse": {
    "k": "2026-12-14",
@@ -81,14 +81,14 @@
    "prelim": []
   },
   "gold": {
-   "k": "2026-12-14",
-   "d": "2026-12-18",
-   "c": 3650.96,
-   "m": 4390.6072,
-   "dist": -0.168461,
+   "k": "2026-12-21",
+   "d": "2026-12-23",
+   "c": 3606.47,
+   "m": 4372.8596,
+   "dist": -0.175261,
    "st": 0,
    "up": 0,
-   "dn": 16,
+   "dn": 17,
    "changed": false,
    "lastSwitch": {
     "k": "2026-06-29",
@@ -98,25 +98,25 @@
     "m": 4290.081
    },
    "next": {
-    "above": 4388.5002,
-    "bandUp": 4522.9243,
-    "bandDown": 4254.2406
+    "above": 4367.9986,
+    "bandUp": 4501.7947,
+    "bandDown": 4234.3661
    },
    "rule": {
     "type": "confirm",
     "n": 4
    },
-   "weeks": 1146,
-   "updated": "2026-12-18T17:38:32.176Z",
-   "src": "Spotpreis gold-api.com 2026-12-18T17:39:10Z (vorläufig, LBMA-Fixing fehlt)",
+   "weeks": 1147,
+   "updated": "2026-12-23T19:31:22.705Z",
+   "src": "Spotpreis gold-api.com 2026-12-23T19:32:09Z (vorläufig, LBMA-Fixing fehlt)",
    "fallback": true,
    "primaryError": "Kursabruf fehlgeschlagen: LBMA HTTP 403 (3 Versuche)",
    "pending": null,
    "holiday": false,
    "partial": false,
    "edge": false,
-   "preliminary": "2026-12-18",
-   "prelimLabel": "Spotpreis 18.12. 17:39 Uhr London (gold-api.com), das LBMA-Fixing fehlt noch",
+   "preliminary": "2026-12-23",
+   "prelimLabel": "Spotpreis 23.12. 19:32 Uhr London (gold-api.com), das LBMA-Fixing fehlt noch",
    "prelim": [
     {
      "k": "2026-09-28",
@@ -237,6 +237,16 @@
      "src": "Spotpreis gold-api.com 2026-12-18T17:39:10Z (vorläufig, LBMA-Fixing fehlt)",
      "fallback": true,
      "primaryError": "Kursabruf fehlgeschlagen: LBMA HTTP 403 (3 Versuche)"
+    },
+    {
+     "k": "2026-12-21",
+     "d": "2026-12-23",
+     "c": 3606.47,
+     "label": "Spotpreis 23.12. 19:32 Uhr London (gold-api.com), das LBMA-Fixing fehlt noch",
+     "why": "spot",
+     "src": "Spotpreis gold-api.com 2026-12-23T19:32:09Z (vorläufig, LBMA-Fixing fehlt)",
+     "fallback": true,
+     "primaryError": "Kursabruf fehlgeschlagen: LBMA HTTP 403 (3 Versuche)"
     }
    ]
   }
@@ -284,17 +294,17 @@
  "step": "live",
  "pendingQueue": 0,
  "goldSnap": {
-  "k": "2026-12-14",
-  "d": "2026-12-18",
-  "p": 3650.96,
-  "t": "2026-12-18T17:39:10Z",
+  "k": "2026-12-21",
+  "d": "2026-12-23",
+  "p": 3606.47,
+  "t": "2026-12-23T19:32:09Z",
   "src": "gold-api.com",
   "late": true
  },
  "outage": {
   "lbma": {
    "since": "2026-10-02T14:22:34.478Z",
-   "last": "2026-12-23T12:08:52.346Z",
+   "last": "2026-12-23T19:31:22.705Z",
    "err": "LBMA HTTP 403 (3 Versuche)"
   }
  }
