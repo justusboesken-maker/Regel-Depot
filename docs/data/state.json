@@ -1,16 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-24T19:28:39.271Z",
+ "updated": "2026-12-24T19:41:03.219Z",
  "assets": {
   "ftse": {
-   "k": "2026-12-14",
-   "d": "2026-12-18",
-   "c": 174.13,
-   "m": 176.5683,
-   "dist": -0.01381,
+   "k": "2026-12-21",
+   "d": "2026-12-24",
+   "c": 176.48,
+   "m": 176.7643,
+   "dist": -0.001608,
    "st": 0,
    "up": 0,
-   "dn": 5,
+   "dn": 6,
    "changed": false,
    "lastSwitch": {
     "k": "2026-11-23",
@@ -20,23 +20,23 @@
     "m": 175.9553
    },
    "next": {
-    "above": 176.7701,
-    "bandUp": 182.1848,
-    "bandDown": 171.3621
+    "above": 176.9574,
+    "bandUp": 182.3778,
+    "bandDown": 171.5437
    },
    "rule": {
     "type": "confirm",
     "n": 2
    },
-   "weeks": 761,
-   "updated": "2026-12-19T05:39:44.353Z",
-   "src": "alphavantage VWRD.LON weekly adjusted",
+   "weeks": 762,
+   "updated": "2026-12-24T19:41:03.219Z",
+   "src": "alphavantage VWRD.LON weekly adjusted + Schlusskurs 2026-12-24 von EODHD (Tagesschluss)",
    "fallback": false,
    "primaryError": null,
    "pending": null,
-   "holiday": false,
+   "holiday": true,
    "partial": false,
-   "edge": false,
+   "edge": true,
    "preliminary": null,
    "prelimLabel": null,
    "prelim": []
@@ -291,7 +291,7 @@
   }
  },
  "queue": [],
- "step": "live",
+ "step": "early-close",
  "pendingQueue": 0,
  "goldSnap": {
   "k": "2026-12-21",
