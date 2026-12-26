@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T11:34:34.887Z",
+ "updated": "2026-12-26T14:58:22.338Z",
  "assets": {
   "ftse": {
    "k": "2026-12-21",
@@ -291,7 +291,7 @@
   }
  },
  "queue": [],
- "step": "live",
+ "step": "sa-close",
  "pendingQueue": 0,
  "goldSnap": {
   "k": "2026-12-21",
@@ -304,7 +304,7 @@
  "outage": {
   "lbma": {
    "since": "2026-10-02T14:22:34.478Z",
-   "last": "2026-12-26T11:34:34.887Z",
+   "last": "2026-12-26T14:58:22.338Z",
    "err": "LBMA HTTP 403 (3 Versuche)"
   }
  }
