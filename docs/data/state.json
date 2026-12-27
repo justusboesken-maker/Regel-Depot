@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27T22:04:11.397Z",
+ "updated": "2026-12-27T23:50:03.185Z",
  "assets": {
   "ftse": {
    "k": "2026-12-21",
@@ -278,20 +278,20 @@
    "src": "gold-api.com XAU/USD spot"
   },
   "btc": {
-   "t": "2026-12-20T23:32:00.246Z",
-   "forWeek": "2026-12-14",
-   "price": 46320.53,
-   "priceTime": "2026-12-20T23:32:00.409Z",
-   "thr": 73994.2529,
-   "dist": -0.373998,
+   "t": "2026-12-27T23:50:03.185Z",
+   "forWeek": "2026-12-21",
+   "price": 49238.01,
+   "priceTime": "2026-12-27T23:50:03.603Z",
+   "thr": 73059.8574,
+   "dist": -0.326059,
    "level": "none",
    "would": null,
-   "text": "Bitcoin steht gerade bei 46.321 $. Schwelle für den Wochenschluss am Sonntag um 24 Uhr UTC: 73.994 $, 37,4 % darunter. Schließt die Woche so, bleibt die Regel auf Cash.",
+   "text": "Bitcoin steht gerade bei 49.238 $. Schwelle für den Wochenschluss am Sonntag um 24 Uhr UTC: 73.060 $, 32,6 % darunter. Schließt die Woche so, bleibt die Regel auf Cash.",
    "src": "coinbase BTC-USD spot"
   }
  },
  "queue": [],
- "step": "live",
+ "step": "so-warn",
  "pendingQueue": 0,
  "goldSnap": {
   "k": "2026-12-21",
